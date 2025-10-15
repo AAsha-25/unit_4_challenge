@@ -14,4 +14,4 @@ class MusicTracks():
         # Parameters:
         #   none 
         # returns : list of all added tracks
-        pass
+        return self.tracks
